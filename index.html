@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Великобритания: сияние солнца империи</title>
+    <link rel="shortcut icon" href="img/ico.png" type="images/png">
+    <style>
+        :root{
+          --bg: #0f1b2b;        /* фон страницы */
+          --card: #13243a;      /* фон карточек/контейнера */
+          --text: #eaf0f8;      /* основной текст */
+          --muted: #b7c3d6;     /* подписи/вторичный текст */
+          --gold: #d4af37;      /* акцент */
+          --shadow: 0 8px 22px rgba(0,0,0,.35);
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('./img/BG.png') no-repeat center/cover fixed; /* как в первом шаблоне */
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--bg);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212,175,55,.35); /* лёгкий золотой акцент */
+        }
+
+        .btn{
+            padding: 10px 14px;
+            background-color: transparent;
+            border-radius: 6px;
+            border: 1px solid var(--gold);
+            color: var(--text);
+            cursor: pointer;
+            transition: .2s ease;
+            margin-left: 30px;
+        }
+        .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+
+        .word{ color: var(--gold); text-decoration: none; }
+        .tube{ width: 100%; }
+
+        header img {
+            width: 65px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .videos{ width: 100%; border-radius: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            animation: slideIn 1s ease-in-out;
+        }
+
+        p{ font-size: 18px; color: var(--text); }
+
+        h2 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 25px;
+            position: relative;
+        }
+        /* тонкая золотая полоса под h2 — как в первом шаблоне */
+        h2::after{
+            content:"";
+            display:block;
+            height:3px;
+            width:84px;
+            margin-top:8px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            border-radius:999px;
+        }
+
+        ul { margin-left: 20px; font-size: 18px; color: var(--text); }
+        ul li { margin-bottom: 10px; }
+
+        .image-container { text-align: center; margin: 20px 0; }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,.35);
+        }
+        .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+        .image-container .caption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+        .fade-in { animation: fadeIn 2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: var(--bg);
+            color: #fff;
+            margin-top: 20px;
+            border-top: 1px solid rgba(212,175,55,.35);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+        <h1>1.7. Великобритания: сияние солнца империи</h1>
+        
+    </header>
+
+    <div class="container">
+
+<section>
+  <h2>Государственное устройство Англии в XVIII веке</h2>
+  <p>После «Славной революции» 1688 года реальная власть в Англии перешла к парламенту, состоящему из Палаты лордов и Палаты общин. Король формально сохранял право назначать министров, однако постепенно оно стало зависеть от партийного большинства в парламенте.</p>
+  <p>В 1707 году оформлен союз Англии и Шотландии — образовалось государство <strong>Великобритания</strong>. Шотландский парламент был упразднён, его представители вошли в английский парламент.</p>
+  <p>Сформировался <strong>Кабинет министров</strong>, а короли Георг I и Георг II практически не участвовали в управлении. Постепенно установилась система, при которой правительство отвечает перед парламентом.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K1.png" alt="Британский парламент" title="Парламентская монархия в Великобритании">
+    <div class="caption">Формирование парламентаризма и правительства</div>
+  </div>
+</section>
+
+<section>
+  <h2>Создание колониальной империи</h2>
+  <p>В XVIII веке Англия проводила внешнюю политику, направленную на ослабление соперников и захват колоний. Основным противником была Франция. Война за испанское наследство (1701–1714) завершилась <strong>Утрехтским миром</strong>, по которому Англия получила Гибралтар, Менорку и торговые права в испанских колониях.</p>
+  <p>Англия одержала победу в борьбе за Канаду и Индию, вытеснив оттуда Францию. К 1760‑м годам Британия владела: 13 колониями в Северной Америке, Канадой, Карибами, частями Индии и факториями в Африке.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K2.png" alt="Британская колониальная империя" title="Великобритания – колониальная держава">
+    <div class="caption">Великая морская и колониальная держава XVIII века</div>
+  </div>
+</section>
+
+<section>
+  <h2>Аграрная революция</h2>
+  <p>В течение 250 лет в Англии происходили радикальные изменения в сельском хозяйстве. Земли концентрировались у крупных землевладельцев, а крестьяне теряли свои участки. Основной рабочей силой стали наёмные сельские рабочие.</p>
+  <p>Производство зерна увеличилось, цены снизились. Спрос на мясо стимулировал развитие животноводства. Расширялась торговля между городом и деревней, строились каналы, мосты, новые дороги.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K3.png" alt="Аграрная революция" title="Изменения в сельском хозяйстве Англии">
+    <div class="caption">Фермеры заменили мелких крестьян. Земли — у аристократов</div>
+  </div>
+</section>
+
+<section>
+  <h2>Промышленный переворот и новые изобретения</h2>
+  <p>К середине XVIII века в Англии начался <strong>промышленный переворот</strong>. Причины: избыток рабочих рук, рост городов, наличие капитала, расширение рынков сбыта.</p>
+  <p>Сначала изменения затронули текстильную промышленность: изобретены «летучий челнок» Джона Кея (1733), прядильная машина «Дженни» Джеймса Харгривса (1765), механический ткацкий станок Эдмунда Картрайта. Изобретение <strong>паровой машины</strong> Джеймсом Уаттом дало возможность строить фабрики вне рек.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K4.png" alt="Промышленная революция в Англии" title="Фабрики и машины">
+    <div class="caption">От мануфактуры — к фабрикам. Начало промышленного века</div>
+  </div>
+</section>
+
+<section>
+  <h2>Луддитское движение</h2>
+  <p>С началом механизации многие рабочие теряли работу и виняли в этом машины. В 1760-х годах начались <strong>волнения луддитов</strong> — они уничтожали станки. Название происходит от легендарного рабочего Недда Лудда.</p>
+  <p>В 1769 году парламент принял закон: за порчу оборудования — смертная казнь. Было казнено 40 луддитов. Это движение стало первым массовым протестом рабочих.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K5.png" alt="Луддиты" title="Протесты рабочих против машин">
+    <div class="caption">Луддиты — первые борцы против машин и безработицы</div>
+  </div>
+</section>
+
+<section>
+  <h2>Итоги: становление индустриального общества</h2>
+  <p>Индустриальный переворот привёл к падению феодальных порядков и укреплению <strong>капитализма</strong>. Формировался внутренний рынок, происходило накопление капитала, разрушались старые сословные границы.</p>
+  <p>Англия стала первой индустриальной державой. Появились новые общественные отношения, усилился интерес к предпринимательству и материальному достатку.</p>
+</section>
+
+</div>
+
+    <footer>
+        &copy; 2025–2026 Блочный проект GPT/Leader — Великобритания: сияние солнца империи
+    </footer>
+</body>
+</html>
